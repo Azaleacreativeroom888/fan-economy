@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>経済学に関する人物 | 経済学ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#2e8b57;
+  --green-dark:#1f5e3b;
+  --green-pale:#e6f2ea;
+  --paper:#fbfdfb;
+  --grid:#d6e8dc;
+  --ink:#1d2b24;
+  --muted:#5b6e63;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--sans);color:var(--ink);line-height:1.9;
+  background-color:var(--paper);
+  background-image:
+    linear-gradient(var(--grid) 1px,transparent 1px),
+    linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:28px 28px;
+}
+a{color:var(--green-dark)}
+a:focus-visible,input:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+
+header{background:var(--green);color:#fff;border-bottom:4px solid var(--green-dark)}
+.bar{max-width:960px;margin:0 auto;padding:14px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.logo{font-family:var(--serif);font-weight:700;font-size:1.3rem;color:#fff;text-decoration:none;letter-spacing:.08em}
+nav ul{list-style:none;display:flex;gap:6px;flex-wrap:wrap}
+nav a{display:block;padding:6px 14px;color:#fff;text-decoration:none;font-weight:500;border-radius:3px;font-size:.95rem}
+nav a:hover{background:rgba(255,255,255,.18)}
+
+main{max-width:760px;margin:0 auto;padding:36px 20px 56px}
+.back{font-size:.88rem;font-weight:700}
+h1{font-family:var(--serif);font-size:clamp(1.8rem,4.6vw,2.4rem);color:var(--green-dark);letter-spacing:.06em;line-height:1.5;margin-top:10px;display:flex;align-items:center;gap:14px}
+h1 .ico{flex:none;width:44px;height:44px;border-radius:50%;background:var(--green);color:#fff;font-size:1.2rem;display:flex;align-items:center;justify-content:center}
+.lead{margin-top:10px;color:var(--muted);font-size:.92rem;line-height:1.8}
+
+.tools{margin-top:22px;background:#fff;border:2px solid var(--green);box-shadow:6px 6px 0 var(--green-pale);padding:16px 18px}
+.tools label{font-weight:700;font-size:.9rem;display:block;margin-bottom:6px}
+.tools input{width:100%;padding:9px 12px;font:inherit;border:1.5px solid var(--green);border-radius:3px;background:var(--paper);color:var(--ink)}
+.count{margin-top:10px;font-size:.82rem;color:var(--muted)}
+
+.people{margin-top:28px;list-style:none;border-left:3px solid var(--green);padding-left:0;margin-left:10px}
+.person{position:relative;margin:0 0 16px 22px;background:#fff;border:1px solid var(--grid);padding:14px 18px}
+.person::before{content:"";position:absolute;left:-32px;top:22px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--green)}
+.person .top{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+.person h2{font-family:var(--serif);font-size:1.2rem;line-height:1.5}
+.person h2 small{font-family:var(--sans);font-weight:400;font-size:.78rem;color:var(--muted);margin-left:8px}
+.year{font-size:.82rem;font-weight:700;color:#fff;background:var(--green);padding:0 12px;border-radius:99px;white-space:nowrap}
+.person p{margin-top:6px;font-size:.95rem}
+.none{margin-top:30px;text-align:center;color:var(--muted)}
+[hidden]{display:none!important}
+
+footer{background:var(--green-dark);color:#dcefe3;text-align:center;padding:22px 20px;font-size:.85rem}
+@media (max-width:520px){
+  .people{margin-left:6px}
+  .person{margin-left:18px;padding:12px 14px}
+  .person::before{left:-28px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a class="logo" href="index.html">経済学ノート</a>
+    <nav aria-label="メインメニュー">
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="blog.html">勉強ログ</a></li>
+        <li><a href="column.html">コラム</a></li>
+        <li><a href="about.html">このサイトについて</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <a class="back" href="column.html">&larr; コラムにもどる</a>
+  <h1><span class="ico" aria-hidden="true">人</span>経済学に関する人物</h1>
+  <p class="lead">経済学の歴史に出てくる人物を、没年の古い順に並べています。名前・没年・解説の3つでまとめました。</p>
+
+  <div class="tools">
+    <label for="q">人物をさがす</label>
+    <input id="q" type="search" placeholder="例：ケインズ、国富論" autocomplete="off">
+    <p class="count" id="count" aria-live="polite"></p>
+  </div>
+
+  <ol class="people" id="list">
+    <li class="person">
+      <div class="top"><h2>フランソワ・ケネー<small>François Quesnay</small></h2><span class="year">1774年没</span></div>
+      <p>フランスの経済学者で、もとは医師。農業こそが富を生むと考える「重農主義」の中心人物。『経済表』で、経済のお金やものの流れを図にして示した。</p>
+    </li>
+    <li class="person">
+      <div class="top"><h2>アダム・スミス<small>Adam Smith</small></h2><span class="year">1790年没</span></div>
+      <p>イギリスの経済学者で、古典派経済学の祖とされる。『国富論』で、分業が生産を高めることや、市場では価格が自然に調整されるはたらきを「見えざる手」にたとえて説明した。</p>
+    </li>
+    <li class="person">
+      <div class="top"><h2>デヴィッド・リカード<small>David Ricardo</small></h2><span class="year">1823年没</span></div>
+      <p>イギリスの経済学者。『経済学および課税の原理』で、比較優位の考え方を示し、国どうしが得意なものに集中して貿易すれば、どちらも得をすることを説明した。</p>
+    </li>
+    <li class="person">
+      <div class="top"><h2>トマス・ロバート・マルサス<small>Thomas Robert Malthus</small></h2><span class="year">1834年没</span></div>
+      <p>イギリスの経済学者。『人口論』で、人口は食料の増え方よりも速く増えやすいと論じ、のちの経済学や社会の議論に大きな影響を与えた。</p>
+    </li>
+    <li class="person">
+      <div class="top"><h2>ジョン・スチュアート・ミル<small>John Stuart Mill</small></h2><span class="year">1873年没</span></div>
+      <p>イギリスの哲学者・経済学者。『経済学原理』で、それまでの古典派経済学を体系的にまとめた。『自由論』でも知られる。</p>
+    </li>
+    <li class="person">
+      <div class="top"><h2>カール・マルクス<small>Karl Marx</small></h2><span class="year">1883年没</span></div>
+      <p>ドイツ出身の思想家・経済学者。『資本論』で資本主義のしくみを分析し、批判した。のちの社会主義や経済学の議論に大きな影響を与えた。</p>
+    </li>
+    <li class="person">
+      <div class="top"><h2>ヴィルフレド・パレート<small>Vilfredo Pareto</small></h2><span class="year">1923年没</span></div>
+      <p>イタリアの経済学者・社会学者。誰かを良くするには、ほかの誰かを悪くするしかない状態を「パレート効率」と呼ぶ考え方で知られる。</p>
+    </li>
+    <li class="person">
+      <div class="top"><h2>アルフレッド・マーシャル<small>Alfred Marshall</small></h2><span class="year">1924年没</span></div>
+      <p>イギリスの経済学者。『経済学原理』で、需要曲線と供給曲線が交わる点で価格が決まることを図で示した。今の経済学の入門書にも出てくるグラフの原型をつくった。</p>
+    </li>
+    <li class="person">
+      <div class="top"><h2>渋沢栄一<small>しぶさわ えいいち</small></h2><span class="year">1931年没</span></div>
+      <p>日本の実業家。第一国立銀行をはじめ、数多くの銀行や会社の設立に関わり、「日本資本主義の父」と呼ばれる。『論語と算盤』で、道徳と経済の両立を説いた。</p>
+    </li>
+    <li class="person">
+      <div class="top"><h2>ジョン・メイナード・ケインズ<small>John Maynard Keynes</small></h2><span class="year">1946年没</span></div>
+      <p>イギリスの経済学者。『雇用・利子および貨幣の一般理論』で、不況のときは政府が支出を増やして需要を支えるべきだと主張した。マクロ経済学の土台をつくった。</p>
+    </li>
+    <li class="person">
+      <div class="top"><h2>ヨーゼフ・シュンペーター<small>Joseph Schumpeter</small></h2><span class="year">1950年没</span></div>
+      <p>オーストリア出身の経済学者。経済が発展する原動力は、企業家による新しい技術や仕組みの導入（イノベーション）だと考え、古いものが壊れ新しいものが生まれる「創造的破壊」を論じた。</p>
+    </li>
+    <li class="person">
+      <div class="top"><h2>フリードリヒ・ハイエク<small>Friedrich Hayek</small></h2><span class="year">1992年没</span></div>
+      <p>オーストリア出身の経済学者。価格は、人々がばらばらに持つ知識を伝える役目をもつと論じ、市場を重んじる立場をとった。1974年にノーベル経済学賞を受賞した。</p>
+    </li>
+    <li class="person">
+      <div class="top"><h2>ミルトン・フリードマン<small>Milton Friedman</small></h2><span class="year">2006年没</span></div>
+      <p>アメリカの経済学者。物価の動きは貨幣の量と深く関わると主張し（マネタリズム）、市場の自由を重んじた。1976年にノーベル経済学賞を受賞した。</p>
+    </li>
+    <li class="person">
+      <div class="top"><h2>ポール・サミュエルソン<small>Paul Samuelson</small></h2><span class="year">2009年没</span></div>
+      <p>アメリカの経済学者。数学を使った経済学を発展させ、教科書『経済学』は世界中で読まれた。1970年にノーベル経済学賞を受賞した。</p>
+    </li>
+    <li class="person">
+      <div class="top"><h2>ジョン・ナッシュ<small>John Nash</small></h2><span class="year">2015年没</span></div>
+      <p>アメリカの数学者。ゲーム理論で、全員が相手の選択を前提に最も良い選択をしている状態（ナッシュ均衡）を示した。1994年にノーベル経済学賞を受賞した。</p>
+    </li>
+  </ol>
+
+  <p class="none" id="none" hidden>見つかりませんでした。別の言葉でも探してみてください。</p>
+</main>
+
+<footer>
+  <p>&copy; 2026 経済学ノート</p>
+</footer>
+
+<script>
+(function(){
+  var q=document.getElementById('q');
+  var count=document.getElementById('count');
+  var none=document.getElementById('none');
+  var items=[].slice.call(document.querySelectorAll('.person'));
+  function update(){
+    var w=q.value.trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(it){
+      var ok=!w||it.textContent.toLowerCase().indexOf(w)!==-1;
+      it.hidden=!ok;
+      if(ok)shown++;
+    });
+    none.hidden=shown!==0;
+    count.textContent=w?shown+'人見つかりました':'全'+items.length+'人';
+  }
+  q.addEventListener('input',update);
+  update();
+})();
+</script>
+
+</body>
+</html>
